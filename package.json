@@ -1,0 +1,23 @@
+{
+  "name": "game-collection-app",
+  "version": "1.0.0",
+  "description": "Full-stack game collection management application",
+  "scripts": {
+    "preinstall": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend start",
+    "test": "npm --prefix backend test"
+  },
+  "keywords": [
+    "games",
+    "collection",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
